@@ -30,7 +30,12 @@
       gap: 1rem;
     }
     h1 { margin: 0; font-size: clamp(1.65rem, 4vw, 2.75rem); font-weight: 650; }
-    h2 { font-size: 1.1rem; margin: 0; }
+    h2, h3 { margin: 0; }
+    h2 { font-size: 1.25rem; }
+    h3 { font-size: 1rem; }
+    .intro { max-width: 40rem; margin: .45rem 0 0; font-size: .9rem; color: #46534b; }
+    .poem-heading { margin: .35rem 0 .8rem; }
+    .poem-heading p { margin: .15rem 0 0; font-size: .82rem; color: #52594f; }
     label { display: flex; gap: .55rem; align-items: center; font-size: .9rem; }
     select {
       font: inherit;
@@ -43,14 +48,14 @@
     .specimens { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 32rem), 1fr)); gap: 1rem; }
     article { min-width: 0; padding: clamp(1rem, 3.1vw, 2rem); border: 1px solid var(--rule); background: var(--paper); }
     .reading {
-      display: flex;
-      flex-wrap: wrap;
-      margin: 1.6em 0 1em;
-      gap: .2em .13em;
+      margin: 1.1rem 0 1.35rem;
       font-family: "SimSun", "Songti SC", serif;
       font-size: clamp(1.5rem, 3.6vw, 2rem);
+      line-height: 1.65;
     }
-    .reading > span { white-space: nowrap; }
+    .reading p { margin: .2em 0; white-space: nowrap; }
+    .reading ruby + ruby { margin-inline-start: .16em; }
+    .reading ruby { ruby-align: center; }
     .reading rt { font-size: .52em; line-height: 1.3; }
     .large {
       font-size: clamp(2.4rem, 7vw, 4rem);
@@ -78,7 +83,10 @@
 <body>
   <main>
     <header>
-      <h1>MiaoXi Pinyin Fonts</h1>
+      <div>
+        <h1>MiaoXi Pinyin Fonts</h1>
+        <p class="intro">Two families for Mandarin reading guides. Both use single-storey a and g and a rising second-tone mark that tapers toward the upper right. Each has five weights with true italics. The sans serif pairs a straight lowercase l with a barred uppercase I.</p>
+      </div>
       <label>Style
         <select id="face">
           <optgroup label="Upright">
@@ -98,28 +106,44 @@
         </select>
       </label>
     </header>
-    <div class="specimens">
-    <article>
-      <h2>Serif · 1.0</h2>
-      <p class="reading" lang="zh-Hans"><span><ruby>我<rt class="pinyin-serif" lang="zh-Latn-pinyin">wǒ</rt></ruby></span><span><ruby>去<rt class="pinyin-serif" lang="zh-Latn-pinyin">qù</rt></ruby></span><span><ruby>买<rt class="pinyin-serif" lang="zh-Latn-pinyin">mǎi</rt></ruby><ruby>了<rt class="pinyin-serif" lang="zh-Latn-pinyin">le</rt></ruby></span><span><ruby>一<rt class="pinyin-serif" lang="zh-Latn-pinyin">yì</rt></ruby><ruby>双<rt class="pinyin-serif" lang="zh-Latn-pinyin">shuāng</rt></ruby></span><span><ruby>上<rt class="pinyin-serif" lang="zh-Latn-pinyin">shàng</rt></ruby><ruby>海<rt class="pinyin-serif" lang="zh-Latn-pinyin">hǎi</rt></ruby></span><span><ruby>的<rt class="pinyin-serif" lang="zh-Latn-pinyin">de</rt></ruby></span><span><ruby>绿<rt class="pinyin-serif" lang="zh-Latn-pinyin">lǜ</rt></ruby><ruby>鞋<rt class="pinyin-serif" lang="zh-Latn-pinyin">xié</rt></ruby><ruby>子<rt class="pinyin-serif" lang="zh-Latn-pinyin">zi</rt></ruby>。</span></p>
-      <p class="large pinyin-serif" lang="zh-Latn-pinyin">a g l I á ǘ ế</p>
-      <dl>
-        <div><dt>Four tones</dt><dd class="pinyin-serif" lang="zh-Latn-pinyin">ā á ǎ à · ǖ ǘ ǚ ǜ</dd></div>
-        <div><dt>Stacked marks</dt><dd class="pinyin-serif" lang="zh-Latn-pinyin">ê̄ ế ê̌ ề · Ê̄ Ế Ê̌ Ề</dd></div>
-        <div><dt>Precomposed / combining</dt><dd class="pinyin-serif" lang="zh-Latn-pinyin">lǜ / lu&#x0308;&#x0300; · xié / xie&#x0301;</dd></div>
-      </dl>
-    </article>
-    <article>
-      <h2>Sans Serif · 1.0</h2>
-      <p class="reading" lang="zh-Hans"><span><ruby>我<rt class="pinyin-sans" lang="zh-Latn-pinyin">wǒ</rt></ruby></span><span><ruby>去<rt class="pinyin-sans" lang="zh-Latn-pinyin">qù</rt></ruby></span><span><ruby>买<rt class="pinyin-sans" lang="zh-Latn-pinyin">mǎi</rt></ruby><ruby>了<rt class="pinyin-sans" lang="zh-Latn-pinyin">le</rt></ruby></span><span><ruby>一<rt class="pinyin-sans" lang="zh-Latn-pinyin">yì</rt></ruby><ruby>双<rt class="pinyin-sans" lang="zh-Latn-pinyin">shuāng</rt></ruby></span><span><ruby>上<rt class="pinyin-sans" lang="zh-Latn-pinyin">shàng</rt></ruby><ruby>海<rt class="pinyin-sans" lang="zh-Latn-pinyin">hǎi</rt></ruby></span><span><ruby>的<rt class="pinyin-sans" lang="zh-Latn-pinyin">de</rt></ruby></span><span><ruby>绿<rt class="pinyin-sans" lang="zh-Latn-pinyin">lǜ</rt></ruby><ruby>鞋<rt class="pinyin-sans" lang="zh-Latn-pinyin">xié</rt></ruby><ruby>子<rt class="pinyin-sans" lang="zh-Latn-pinyin">zi</rt></ruby>。</span></p>
-      <p class="large pinyin-sans" lang="zh-Latn-pinyin">a g l I á ǘ ế</p>
-      <dl>
-        <div><dt>Four tones</dt><dd class="pinyin-sans" lang="zh-Latn-pinyin">ā á ǎ à · ǖ ǘ ǚ ǜ</dd></div>
-        <div><dt>Stacked marks</dt><dd class="pinyin-sans" lang="zh-Latn-pinyin">ê̄ ế ê̌ ề · Ê̄ Ế Ê̌ Ề</dd></div>
-        <div><dt>Precomposed / combining</dt><dd class="pinyin-sans" lang="zh-Latn-pinyin">lǜ / lu&#x0308;&#x0300; · xié / xie&#x0301;</dd></div>
-      </dl>
-    </article>
-    </div>
+    <section aria-labelledby="poem-title">
+      <div class="poem-heading">
+        <h2 id="poem-title"><span lang="zh-Hans">咏鹅</span> · Ode to the Goose</h2>
+        <p>Luo Binwang, Tang dynasty</p>
+      </div>
+      <div class="specimens">
+        <article>
+          <h3>Serif · 1.0</h3>
+          <div class="reading" lang="zh-Hans">
+            <p><ruby>鹅<rt class="pinyin-serif" lang="zh-Latn-pinyin">é</rt></ruby>，<ruby>鹅<rt class="pinyin-serif" lang="zh-Latn-pinyin">é</rt></ruby>，<ruby>鹅<rt class="pinyin-serif" lang="zh-Latn-pinyin">é</rt></ruby>，</p>
+            <p><ruby>曲<rt class="pinyin-serif" lang="zh-Latn-pinyin">qū</rt></ruby><ruby>项<rt class="pinyin-serif" lang="zh-Latn-pinyin">xiàng</rt></ruby><ruby>向<rt class="pinyin-serif" lang="zh-Latn-pinyin">xiàng</rt></ruby><ruby>天<rt class="pinyin-serif" lang="zh-Latn-pinyin">tiān</rt></ruby><ruby>歌<rt class="pinyin-serif" lang="zh-Latn-pinyin">gē</rt></ruby>。</p>
+            <p><ruby>白<rt class="pinyin-serif" lang="zh-Latn-pinyin">bái</rt></ruby><ruby>毛<rt class="pinyin-serif" lang="zh-Latn-pinyin">máo</rt></ruby><ruby>浮<rt class="pinyin-serif" lang="zh-Latn-pinyin">fú</rt></ruby><ruby>绿<rt class="pinyin-serif" lang="zh-Latn-pinyin">lǜ</rt></ruby><ruby>水<rt class="pinyin-serif" lang="zh-Latn-pinyin">shuǐ</rt></ruby>，</p>
+            <p><ruby>红<rt class="pinyin-serif" lang="zh-Latn-pinyin">hóng</rt></ruby><ruby>掌<rt class="pinyin-serif" lang="zh-Latn-pinyin">zhǎng</rt></ruby><ruby>拨<rt class="pinyin-serif" lang="zh-Latn-pinyin">bō</rt></ruby><ruby>清<rt class="pinyin-serif" lang="zh-Latn-pinyin">qīng</rt></ruby><ruby>波<rt class="pinyin-serif" lang="zh-Latn-pinyin">bō</rt></ruby>。</p>
+          </div>
+          <p class="large pinyin-serif" lang="zh-Latn-pinyin">a g l I á ǘ ế</p>
+          <dl>
+            <div><dt>Four tones</dt><dd class="pinyin-serif" lang="zh-Latn-pinyin">ā á ǎ à · ǖ ǘ ǚ ǜ</dd></div>
+            <div><dt>Stacked marks</dt><dd class="pinyin-serif" lang="zh-Latn-pinyin">ê̄ ế ê̌ ề · Ê̄ Ế Ê̌ Ề</dd></div>
+            <div><dt>Precomposed / combining</dt><dd class="pinyin-serif" lang="zh-Latn-pinyin">lǜ / lu&#x0308;&#x0300; · é / e&#x0301;</dd></div>
+          </dl>
+        </article>
+        <article>
+          <h3>Sans Serif · 1.0</h3>
+          <div class="reading" lang="zh-Hans">
+            <p><ruby>鹅<rt class="pinyin-sans" lang="zh-Latn-pinyin">é</rt></ruby>，<ruby>鹅<rt class="pinyin-sans" lang="zh-Latn-pinyin">é</rt></ruby>，<ruby>鹅<rt class="pinyin-sans" lang="zh-Latn-pinyin">é</rt></ruby>，</p>
+            <p><ruby>曲<rt class="pinyin-sans" lang="zh-Latn-pinyin">qū</rt></ruby><ruby>项<rt class="pinyin-sans" lang="zh-Latn-pinyin">xiàng</rt></ruby><ruby>向<rt class="pinyin-sans" lang="zh-Latn-pinyin">xiàng</rt></ruby><ruby>天<rt class="pinyin-sans" lang="zh-Latn-pinyin">tiān</rt></ruby><ruby>歌<rt class="pinyin-sans" lang="zh-Latn-pinyin">gē</rt></ruby>。</p>
+            <p><ruby>白<rt class="pinyin-sans" lang="zh-Latn-pinyin">bái</rt></ruby><ruby>毛<rt class="pinyin-sans" lang="zh-Latn-pinyin">máo</rt></ruby><ruby>浮<rt class="pinyin-sans" lang="zh-Latn-pinyin">fú</rt></ruby><ruby>绿<rt class="pinyin-sans" lang="zh-Latn-pinyin">lǜ</rt></ruby><ruby>水<rt class="pinyin-sans" lang="zh-Latn-pinyin">shuǐ</rt></ruby>，</p>
+            <p><ruby>红<rt class="pinyin-sans" lang="zh-Latn-pinyin">hóng</rt></ruby><ruby>掌<rt class="pinyin-sans" lang="zh-Latn-pinyin">zhǎng</rt></ruby><ruby>拨<rt class="pinyin-sans" lang="zh-Latn-pinyin">bō</rt></ruby><ruby>清<rt class="pinyin-sans" lang="zh-Latn-pinyin">qīng</rt></ruby><ruby>波<rt class="pinyin-sans" lang="zh-Latn-pinyin">bō</rt></ruby>。</p>
+          </div>
+          <p class="large pinyin-sans" lang="zh-Latn-pinyin">a g l I á ǘ ế</p>
+          <dl>
+            <div><dt>Four tones</dt><dd class="pinyin-sans" lang="zh-Latn-pinyin">ā á ǎ à · ǖ ǘ ǚ ǜ</dd></div>
+            <div><dt>Stacked marks</dt><dd class="pinyin-sans" lang="zh-Latn-pinyin">ê̄ ế ê̌ ề · Ê̄ Ế Ê̌ Ề</dd></div>
+            <div><dt>Precomposed / combining</dt><dd class="pinyin-sans" lang="zh-Latn-pinyin">lǜ / lu&#x0308;&#x0300; · é / e&#x0301;</dd></div>
+          </dl>
+        </article>
+      </div>
+    </section>
     <footer>
       <span>SIL Open Font License 1.1</span>
       <a href="fonts/serif/OFL.txt">Serif license</a>

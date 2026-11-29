@@ -138,18 +138,14 @@
       line-height: .7;
       margin: .8rem 0 .5rem;
     }
+    .poem-author { margin: 0 0 .4rem; color: #645a53; font-size: .85rem; }
     .sentence {
-      margin: 0;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: baseline;
-      column-gap: .16em;
-      row-gap: .35em;
       font-family: "SimSun", "Songti SC", serif;
       font-size: clamp(1.55rem, 4.9vw, 2.9rem);
-      line-height: 1.55;
+      line-height: 1.6;
     }
-    .word { white-space: nowrap; }
+    .sentence p { margin: .2em 0; white-space: nowrap; }
+    .sentence ruby + ruby { margin-inline-start: .16em; }
     ruby { ruby-align: center; }
     rt.sample {
       display: ruby-text;
@@ -198,8 +194,14 @@
       <p>字符总览 · v1.0</p>
     </header>
     <section id="reading">
-      <h2>注音示例</h2>
-      <p class="sentence"><span class="word"><ruby>我<rp>（</rp><rt class="sample" lang="zh-Latn-pinyin">wǒ</rt><rp>）</rp></ruby></span><span class="word"><ruby>去<rp>（</rp><rt class="sample" lang="zh-Latn-pinyin">qù</rt><rp>）</rp></ruby></span><span class="word"><ruby>买<rp>（</rp><rt class="sample" lang="zh-Latn-pinyin">mǎi</rt><rp>）</rp></ruby><ruby>了<rp>（</rp><rt class="sample" lang="zh-Latn-pinyin">le</rt><rp>）</rp></ruby></span><span class="word"><ruby>一<rp>（</rp><rt class="sample" lang="zh-Latn-pinyin">yì</rt><rp>）</rp></ruby><ruby>双<rp>（</rp><rt class="sample" lang="zh-Latn-pinyin">shuāng</rt><rp>）</rp></ruby></span><span class="word"><ruby>上<rp>（</rp><rt class="sample" lang="zh-Latn-pinyin">shàng</rt><rp>）</rp></ruby><ruby>海<rp>（</rp><rt class="sample" lang="zh-Latn-pinyin">hǎi</rt><rp>）</rp></ruby></span><span class="word"><ruby>的<rp>（</rp><rt class="sample" lang="zh-Latn-pinyin">de</rt><rp>）</rp></ruby></span><span class="word"><ruby>绿<rp>（</rp><rt class="sample" lang="zh-Latn-pinyin">lǜ</rt><rp>）</rp></ruby></span><span class="word"><ruby>鞋<rp>（</rp><rt class="sample" lang="zh-Latn-pinyin">xié</rt><rp>）</rp></ruby><ruby>子<rp>（</rp><rt class="sample" lang="zh-Latn-pinyin">zi</rt><rp>）</rp></ruby>。</span></p>
+      <h2>《咏鹅》</h2>
+      <p class="poem-author">唐 · 骆宾王</p>
+      <div class="sentence" lang="zh-Hans">
+        <p><ruby>鹅<rp>（</rp><rt class="sample" lang="zh-Latn-pinyin">é</rt><rp>）</rp></ruby>，<ruby>鹅<rp>（</rp><rt class="sample" lang="zh-Latn-pinyin">é</rt><rp>）</rp></ruby>，<ruby>鹅<rp>（</rp><rt class="sample" lang="zh-Latn-pinyin">é</rt><rp>）</rp></ruby>，</p>
+        <p><ruby>曲<rp>（</rp><rt class="sample" lang="zh-Latn-pinyin">qū</rt><rp>）</rp></ruby><ruby>项<rp>（</rp><rt class="sample" lang="zh-Latn-pinyin">xiàng</rt><rp>）</rp></ruby><ruby>向<rp>（</rp><rt class="sample" lang="zh-Latn-pinyin">xiàng</rt><rp>）</rp></ruby><ruby>天<rp>（</rp><rt class="sample" lang="zh-Latn-pinyin">tiān</rt><rp>）</rp></ruby><ruby>歌<rp>（</rp><rt class="sample" lang="zh-Latn-pinyin">gē</rt><rp>）</rp></ruby>。</p>
+        <p><ruby>白<rp>（</rp><rt class="sample" lang="zh-Latn-pinyin">bái</rt><rp>）</rp></ruby><ruby>毛<rp>（</rp><rt class="sample" lang="zh-Latn-pinyin">máo</rt><rp>）</rp></ruby><ruby>浮<rp>（</rp><rt class="sample" lang="zh-Latn-pinyin">fú</rt><rp>）</rp></ruby><ruby>绿<rp>（</rp><rt class="sample" lang="zh-Latn-pinyin">lǜ</rt><rp>）</rp></ruby><ruby>水<rp>（</rp><rt class="sample" lang="zh-Latn-pinyin">shuǐ</rt><rp>）</rp></ruby>，</p>
+        <p><ruby>红<rp>（</rp><rt class="sample" lang="zh-Latn-pinyin">hóng</rt><rp>）</rp></ruby><ruby>掌<rp>（</rp><rt class="sample" lang="zh-Latn-pinyin">zhǎng</rt><rp>）</rp></ruby><ruby>拨<rp>（</rp><rt class="sample" lang="zh-Latn-pinyin">bō</rt><rp>）</rp></ruby><ruby>清<rp>（</rp><rt class="sample" lang="zh-Latn-pinyin">qīng</rt><rp>）</rp></ruby><ruby>波<rp>（</rp><rt class="sample" lang="zh-Latn-pinyin">bō</rt><rp>）</rp></ruby>。</p>
+      </div>
       <div class="details" aria-label="单层字形、二声与 l、I 放大"><span class="sample" lang="zh-Latn-pinyin">l</span><span class="sample" lang="zh-Latn-pinyin">I</span><span class="sample" lang="zh-Latn-pinyin">a</span><span class="sample" lang="zh-Latn-pinyin">g</span><span class="sample" lang="zh-Latn-pinyin">á</span><span class="sample" lang="zh-Latn-pinyin">ǘ</span><span class="sample" lang="zh-Latn-pinyin">ế</span></div>
     </section>
     <section id="tones">

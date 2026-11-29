@@ -2,7 +2,7 @@
 
 MiaoXi Pinyin offers serif and sans-serif families for Mandarin pronunciation guides in textbooks, picture books, and on the web. Both families are available in version **1.0** and are free for commercial and noncommercial use under the SIL Open Font License 1.1.
 
-[Download v1.0](https://github.com/edutv/miaoxi-pinyin-fonts/releases/tag/v1.0) · [Compare the two families online](https://edutv.github.io/miaoxi-pinyin-fonts/web/)
+[Download v1.0](https://github.com/edutv/miaoxi-pinyin-fonts/releases/tag/v1.0) · [Compare the families in “Ode to the Goose” (咏鹅)](https://edutv.github.io/miaoxi-pinyin-fonts/web/)
 
 ## Features
 
@@ -28,8 +28,8 @@ Copy `web/pinyin.css` and `web/fonts/` together to your site, preserving the rel
 ```html
 <link rel="stylesheet" href="/assets/pinyin/pinyin.css">
 
-<ruby>绿<rt class="pinyin-sans" lang="zh-Latn-pinyin">lǜ</rt></ruby>
-<ruby>鞋<rt class="pinyin-serif" lang="zh-Latn-pinyin">xié</rt></ruby>
+<ruby>鹅<rt class="pinyin-sans" lang="zh-Latn-pinyin">é</rt></ruby>
+<ruby>歌<rt class="pinyin-serif" lang="zh-Latn-pinyin">gē</rt></ruby>
 ```
 
 Use `font-weight` and `font-style` to select a face. For example, `font-weight: 700; font-style: italic` selects Bold Italic. Serve WOFF2 files as `font/woff2`. A separate font host needs to allow the page origin through CORS.
