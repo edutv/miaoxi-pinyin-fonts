@@ -1,0 +1,169 @@
+@font-face {
+  font-family: "MiaoXi Pinyin Serif";
+  src: url("./fonts/serif/MiaoXiPinyinSerif-Black.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MiaoXi Pinyin Serif";
+  src: url("./fonts/serif/MiaoXiPinyinSerif-BlackItalic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MiaoXi Pinyin Serif";
+  src: url("./fonts/serif/MiaoXiPinyinSerif-Bold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MiaoXi Pinyin Serif";
+  src: url("./fonts/serif/MiaoXiPinyinSerif-BoldItalic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MiaoXi Pinyin Serif";
+  src: url("./fonts/serif/MiaoXiPinyinSerif-ExtraLight.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MiaoXi Pinyin Serif";
+  src: url("./fonts/serif/MiaoXiPinyinSerif-ExtraLightItalic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 200;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MiaoXi Pinyin Serif";
+  src: url("./fonts/serif/MiaoXiPinyinSerif-Italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MiaoXi Pinyin Serif";
+  src: url("./fonts/serif/MiaoXiPinyinSerif-Light.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MiaoXi Pinyin Serif";
+  src: url("./fonts/serif/MiaoXiPinyinSerif-LightItalic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MiaoXi Pinyin Serif";
+  src: url("./fonts/serif/MiaoXiPinyinSerif-Regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MiaoXi Pinyin Sans";
+  src: url("./fonts/sans/MiaoXiPinyinSans-Black.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MiaoXi Pinyin Sans";
+  src: url("./fonts/sans/MiaoXiPinyinSans-BlackItalic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MiaoXi Pinyin Sans";
+  src: url("./fonts/sans/MiaoXiPinyinSans-Bold.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MiaoXi Pinyin Sans";
+  src: url("./fonts/sans/MiaoXiPinyinSans-BoldItalic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MiaoXi Pinyin Sans";
+  src: url("./fonts/sans/MiaoXiPinyinSans-ExtraLight.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MiaoXi Pinyin Sans";
+  src: url("./fonts/sans/MiaoXiPinyinSans-ExtraLightItalic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 200;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MiaoXi Pinyin Sans";
+  src: url("./fonts/sans/MiaoXiPinyinSans-Italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MiaoXi Pinyin Sans";
+  src: url("./fonts/sans/MiaoXiPinyinSans-Light.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MiaoXi Pinyin Sans";
+  src: url("./fonts/sans/MiaoXiPinyinSans-LightItalic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 300;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MiaoXi Pinyin Sans";
+  src: url("./fonts/sans/MiaoXiPinyinSans-Regular.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+.pinyin-serif {
+  font-family: "MiaoXi Pinyin Serif", serif;
+  font-synthesis: none;
+}
+
+.pinyin-sans {
+  font-family: "MiaoXi Pinyin Sans", sans-serif;
+  font-synthesis: none;
+}

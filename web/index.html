@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MiaoXi Standard Hanyu Pinyin Fonts — Web Specimen</title>
+  <link rel="stylesheet" href="pinyin.css">
+  <style>
+    * { box-sizing: border-box; }
+    :root {
+      --weight: 400;
+      --style: normal;
+      --paper: #fffcf6;
+      --rule: #d7d3c6;
+      --ink: #173f39;
+      color: #252925;
+      color-scheme: light;
+      background: #f2efe6;
+      font-family: "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+      line-height: 1.5;
+    }
+    body { margin: 0; }
+    main { max-width: 88rem; padding: clamp(1.2rem, 5vw, 3.75rem); margin: auto; }
+    header {
+      padding-bottom: 1.3rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: end;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    h1 { margin: 0; font-size: clamp(1.65rem, 4vw, 2.75rem); font-weight: 650; }
+    h2 { font-size: 1.1rem; margin: 0; }
+    label { display: flex; gap: .55rem; align-items: center; font-size: .9rem; }
+    select {
+      font: inherit;
+      padding: .35em .45em;
+      background: var(--paper);
+      color: inherit;
+      border: 1px solid #77786b;
+      border-radius: .2rem;
+    }
+    .specimens { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 32rem), 1fr)); gap: 1rem; }
+    article { min-width: 0; padding: clamp(1rem, 3.1vw, 2rem); border: 1px solid var(--rule); background: var(--paper); }
+    .reading {
+      display: flex;
+      flex-wrap: wrap;
+      margin: 1.6em 0 1em;
+      gap: .2em .13em;
+      font-family: "SimSun", "Songti SC", serif;
+      font-size: clamp(1.5rem, 3.6vw, 2rem);
+    }
+    .reading > span { white-space: nowrap; }
+    .reading rt { font-size: .52em; line-height: 1.3; }
+    .large {
+      font-size: clamp(2.4rem, 7vw, 4rem);
+      margin: 0;
+      line-height: 1.4;
+      border-block: 1px solid var(--rule);
+      padding: .12em 0 .24em;
+      overflow-wrap: anywhere;
+      word-spacing: .07em;
+    }
+    dl { margin: 1rem 0 0; }
+    dl > div { display: grid; grid-template-columns: 9rem minmax(0, 1fr); gap: .15rem .35rem; padding: .3rem 0; align-items: baseline; }
+    dt { color: #52594f; font-size: .78rem; }
+    dd { margin: 0; font-size: clamp(1.08rem, 3vw, 1.55rem); overflow-wrap: anywhere; }
+    .pinyin-serif, .pinyin-sans { font-weight: var(--weight); font-style: var(--style); color: var(--ink); }
+    footer { display: flex; flex-wrap: wrap; gap: .3rem 1rem; align-items: baseline; font-size: .78rem; margin-top: 1rem; }
+    a { color: var(--ink); text-underline-offset: .2em; }
+    @media (max-width: 28rem) { dl > div { grid-template-columns: 1fr; } }
+    @media print {
+      :root { background: white; color: black; }
+      article { break-inside: avoid; background: white; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>MiaoXi Pinyin Fonts</h1>
+      <label>Style
+        <select id="face">
+          <optgroup label="Upright">
+            <option value="200 normal">Extra Light</option>
+            <option value="300 normal">Light</option>
+            <option value="400 normal" selected>Regular</option>
+            <option value="700 normal">Bold</option>
+            <option value="900 normal">Black</option>
+          </optgroup>
+          <optgroup label="Italic">
+            <option value="200 italic">Extra Light Italic</option>
+            <option value="300 italic">Light Italic</option>
+            <option value="400 italic">Italic</option>
+            <option value="700 italic">Bold Italic</option>
+            <option value="900 italic">Black Italic</option>
+          </optgroup>
+        </select>
+      </label>
+    </header>
+    <div class="specimens">
+    <article>
+      <h2>Serif · 1.0</h2>
+      <p class="reading" lang="zh-Hans"><span><ruby>我<rt class="pinyin-serif" lang="zh-Latn-pinyin">wǒ</rt></ruby></span><span><ruby>去<rt class="pinyin-serif" lang="zh-Latn-pinyin">qù</rt></ruby></span><span><ruby>买<rt class="pinyin-serif" lang="zh-Latn-pinyin">mǎi</rt></ruby><ruby>了<rt class="pinyin-serif" lang="zh-Latn-pinyin">le</rt></ruby></span><span><ruby>一<rt class="pinyin-serif" lang="zh-Latn-pinyin">yì</rt></ruby><ruby>双<rt class="pinyin-serif" lang="zh-Latn-pinyin">shuāng</rt></ruby></span><span><ruby>上<rt class="pinyin-serif" lang="zh-Latn-pinyin">shàng</rt></ruby><ruby>海<rt class="pinyin-serif" lang="zh-Latn-pinyin">hǎi</rt></ruby></span><span><ruby>的<rt class="pinyin-serif" lang="zh-Latn-pinyin">de</rt></ruby></span><span><ruby>绿<rt class="pinyin-serif" lang="zh-Latn-pinyin">lǜ</rt></ruby><ruby>鞋<rt class="pinyin-serif" lang="zh-Latn-pinyin">xié</rt></ruby><ruby>子<rt class="pinyin-serif" lang="zh-Latn-pinyin">zi</rt></ruby>。</span></p>
+      <p class="large pinyin-serif" lang="zh-Latn-pinyin">a g l I á ǘ ế</p>
+      <dl>
+        <div><dt>Four tones</dt><dd class="pinyin-serif" lang="zh-Latn-pinyin">ā á ǎ à · ǖ ǘ ǚ ǜ</dd></div>
+        <div><dt>Stacked marks</dt><dd class="pinyin-serif" lang="zh-Latn-pinyin">ê̄ ế ê̌ ề · Ê̄ Ế Ê̌ Ề</dd></div>
+        <div><dt>Precomposed / combining</dt><dd class="pinyin-serif" lang="zh-Latn-pinyin">lǜ / lu&#x0308;&#x0300; · xié / xie&#x0301;</dd></div>
+      </dl>
+    </article>
+    <article>
+      <h2>Sans Serif · 1.0</h2>
+      <p class="reading" lang="zh-Hans"><span><ruby>我<rt class="pinyin-sans" lang="zh-Latn-pinyin">wǒ</rt></ruby></span><span><ruby>去<rt class="pinyin-sans" lang="zh-Latn-pinyin">qù</rt></ruby></span><span><ruby>买<rt class="pinyin-sans" lang="zh-Latn-pinyin">mǎi</rt></ruby><ruby>了<rt class="pinyin-sans" lang="zh-Latn-pinyin">le</rt></ruby></span><span><ruby>一<rt class="pinyin-sans" lang="zh-Latn-pinyin">yì</rt></ruby><ruby>双<rt class="pinyin-sans" lang="zh-Latn-pinyin">shuāng</rt></ruby></span><span><ruby>上<rt class="pinyin-sans" lang="zh-Latn-pinyin">shàng</rt></ruby><ruby>海<rt class="pinyin-sans" lang="zh-Latn-pinyin">hǎi</rt></ruby></span><span><ruby>的<rt class="pinyin-sans" lang="zh-Latn-pinyin">de</rt></ruby></span><span><ruby>绿<rt class="pinyin-sans" lang="zh-Latn-pinyin">lǜ</rt></ruby><ruby>鞋<rt class="pinyin-sans" lang="zh-Latn-pinyin">xié</rt></ruby><ruby>子<rt class="pinyin-sans" lang="zh-Latn-pinyin">zi</rt></ruby>。</span></p>
+      <p class="large pinyin-sans" lang="zh-Latn-pinyin">a g l I á ǘ ế</p>
+      <dl>
+        <div><dt>Four tones</dt><dd class="pinyin-sans" lang="zh-Latn-pinyin">ā á ǎ à · ǖ ǘ ǚ ǜ</dd></div>
+        <div><dt>Stacked marks</dt><dd class="pinyin-sans" lang="zh-Latn-pinyin">ê̄ ế ê̌ ề · Ê̄ Ế Ê̌ Ề</dd></div>
+        <div><dt>Precomposed / combining</dt><dd class="pinyin-sans" lang="zh-Latn-pinyin">lǜ / lu&#x0308;&#x0300; · xié / xie&#x0301;</dd></div>
+      </dl>
+    </article>
+    </div>
+    <footer>
+      <span>SIL Open Font License 1.1</span>
+      <a href="fonts/serif/OFL.txt">Serif license</a>
+      <a href="fonts/sans/OFL.txt">Sans Serif license</a>
+    </footer>
+  </main>
+  <script>
+    const face = document.getElementById("face");
+    function updateFace() {
+      const [weight, style] = face.value.split(" ");
+      document.documentElement.style.setProperty("--weight", weight);
+      document.documentElement.style.setProperty("--style", style);
+    }
+    face.addEventListener("change", updateFace);
+    updateFace();
+  </script>
+</body>
+</html>
